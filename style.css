@@ -273,3 +273,9 @@ footer {
         font-size: 13px;
     }
 }
+
+.subject-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 24px; }
+.subject-card { border: 1px solid #dce4ef; border-radius: 12px; padding: 22px; background: #f8fafc; }
+.subject-card h2 { margin-top: 0; }
+.subject-card button { width: 100%; }
+@media (max-width: 700px) { .subject-grid { grid-template-columns: 1fr; } }
